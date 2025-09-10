@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "SampleTool",
+          "rules": [
+            {
+              "id": "S001",
+              "name": "CommandInjection",
+              "properties": {
+                "tags": ["CWE-78"]
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "S001",
+          "level": "error",
+          "message": {"text": "Potential command injection"},
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {"uri": "src/app.py"},
+                "region": {"startLine": 42, "startColumn": 9}
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

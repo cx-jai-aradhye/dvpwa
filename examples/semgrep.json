@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "check_id": "python.lang.security.injection.os-system",
+      "path": "app/main.py",
+      "start": {"line": 10, "col": 5},
+      "end": {"line": 10, "col": 20},
+      "extra": {
+        "message": "Avoid os.system with untrusted input",
+        "severity": "HIGH",
+        "metadata": {"cwe": ["CWE-78"]}
+      }
+    },
+    {
+      "check_id": "python.lang.best-practice.print",
+      "path": "app/utils.py",
+      "start": {"line": 3, "col": 1},
+      "end": {"line": 3, "col": 10},
+      "extra": {
+        "message": "Prefer logging over print",
+        "severity": "LOW",
+        "metadata": {"cwe": []}
+      }
+    }
+  ]
+}
+
